@@ -1,0 +1,35 @@
+# Data (reproduced via `make data`)
+data/raw/
+data/processed/
+
+# Trained models (reproduced via `make train`)
+models/
+
+# Generated reports (reproduced via `make eval` / `make eda`)
+reports/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
